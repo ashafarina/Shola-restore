@@ -1,0 +1,8 @@
+{
+  "name": "Shola-Restore",
+  "description": "A high-precision GIS mapping application for ecological restoration in the Western Ghats, featuring real-time wildlife tracking, invasive species management, and community land-use monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
